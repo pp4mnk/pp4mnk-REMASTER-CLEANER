@@ -1,0 +1,77 @@
+test_browser_default_public_mode (__main__.TestCleaner.test_browser_default_public_mode) ... ok
+test_changed_since_analysis (__main__.TestCleaner.test_changed_since_analysis) ... ok
+test_default_cleanup_preserves_desktop (__main__.TestCleaner.test_default_cleanup_preserves_desktop) ... ok
+test_etc_connection_individual_removal (__main__.TestCleaner.test_etc_connection_individual_removal) ... ok
+test_etc_legacy_optional (__main__.TestCleaner.test_etc_legacy_optional) ... ok
+test_etc_shadow_never_removed (__main__.TestCleaner.test_etc_shadow_never_removed) ... ok
+test_etc_symlink_blocked (__main__.TestCleaner.test_etc_symlink_blocked) ... ok
+test_guard_interrupts (__main__.TestCleaner.test_guard_interrupts) ... ok
+test_hardlink_rejected (__main__.TestCleaner.test_hardlink_rejected) ... ok
+test_live_alias_rejected (__main__.TestCleaner.test_live_alias_rejected) ... ok
+test_mount_block (__main__.TestCleaner.test_mount_block) ... ok
+test_nested_symlink (__main__.TestCleaner.test_nested_symlink) ... ok
+test_no_remaster_refused (__main__.TestCleaner.test_no_remaster_refused) ... ok
+test_nonallowlisted_rejected (__main__.TestCleaner.test_nonallowlisted_rejected) ... ok
+test_private_docs_optional (__main__.TestCleaner.test_private_docs_optional) ... ok
+test_puppy_stage_link_rejected (__main__.TestCleaner.test_puppy_stage_link_rejected) ... ok
+test_puppy_tmp_alias (__main__.TestCleaner.test_puppy_tmp_alias) ... ok
+test_report_private_permissions (__main__.TestCleaner.test_report_private_permissions) ... ok
+test_smart_extra_network_and_identity (__main__.TestCleaner.test_smart_extra_network_and_identity) ... ok
+test_smart_extra_secrets_history (__main__.TestCleaner.test_smart_extra_secrets_history) ... ok
+test_smart_limit_reported (__main__.TestCleaner.test_smart_limit_reported) ... ok
+test_smart_no_parent_of_protected_desktop (__main__.TestCleaner.test_smart_no_parent_of_protected_desktop) ... ok
+test_smart_personal_spanish_and_top_file (__main__.TestCleaner.test_smart_personal_spanish_and_top_file) ... ok
+test_smart_portable_profile_only (__main__.TestCleaner.test_smart_portable_profile_only) ... ok
+test_smart_profile_revalidate_marker (__main__.TestCleaner.test_smart_profile_revalidate_marker) ... ok
+test_smart_reject_link_to_active_portable (__main__.TestCleaner.test_smart_reject_link_to_active_portable) ... ok
+test_special_file_rejected (__main__.TestCleaner.test_special_file_rejected) ... ok
+test_stage_symlink_rejected (__main__.TestCleaner.test_stage_symlink_rejected) ... ok
+test_startup_no_manual_button (__main__.TestCleaner.test_startup_no_manual_button) ... ok
+test_symlink_candidate (__main__.TestCleaner.test_symlink_candidate) ... ok
+test_symlink_parent (__main__.TestCleaner.test_symlink_parent) ... ok
+test_traversal_rejected (__main__.TestCleaner.test_traversal_rejected) ... ok
+test_unexpected_tmp_alias_rejected (__main__.TestCleaner.test_unexpected_tmp_alias_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.228s
+
+OK
+test_bad_magic (__main__.AuditTests.test_bad_magic) ... ok
+test_build_audit_other_files (__main__.AuditTests.test_build_audit_other_files) ... ok
+test_desktop_not_secret (__main__.AuditTests.test_desktop_not_secret) ... ok
+test_iso_duplicates (__main__.AuditTests.test_iso_duplicates) ... ok
+test_iso_mock_all_sfs (__main__.AuditTests.test_iso_mock_all_sfs) ... ok
+test_iso_parse_spaces (__main__.AuditTests.test_iso_parse_spaces) ... ok
+test_missing_dependency_is_incomplete (__main__.AuditTests.test_missing_dependency_is_incomplete) ... ok
+test_mock_sfs_end_to_end_and_no_changes (__main__.AuditTests.test_mock_sfs_end_to_end_and_no_changes) ... ok
+test_no_matches_never_certified (__main__.AuditTests.test_no_matches_never_certified) ... ok
+test_parse_sfs (__main__.AuditTests.test_parse_sfs) ... ok
+test_password_hash (__main__.AuditTests.test_password_hash) ... ok
+test_save (__main__.AuditTests.test_save) ... ok
+test_secret_values_not_reported (__main__.AuditTests.test_secret_values_not_reported) ... ok
+test_sensitive_paths (__main__.AuditTests.test_sensitive_paths) ... ok
+test_smart_extra_paths (__main__.AuditTests.test_smart_extra_paths) ... ok
+test_smart_tokens_in_custom_config_without_value (__main__.AuditTests.test_smart_tokens_in_custom_config_without_value) ... ok
+test_traversal (__main__.AuditTests.test_traversal) ... ok
+test_unknown_listing (__main__.AuditTests.test_unknown_listing) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.031s
+
+OK
+
+VERIFICATION / VALIDACIÓN
+- 33 cleaner tests and 18 audit tests passed (51 total), also using /usr/bin/python3.
+- GTK3 import, Python syntax, shell syntax and desktop-file-validate passed.
+- Launch-button removal and default auto-start branch checked in source.
+- Smart discovery limit, protected ancestors, portable binaries, credential paths,
+  symlinks, hardlinks, metadata changes and temporary stages exercised by fixtures.
+- ISO/SFS audit tests are simulated using mocks. No physical Puppy installation,
+  RemasterPup2 workflow, GUI display, actual SFS/ISO creation or boot verified.
+- No live data or SAVE was modified in destructive tests.
+- Manual verification required: clean install, automatic launch only once,
+  both stages and languages, selected cleanup, final ISO audit/boot in RAM.
+
+PET tar/gzip and appended MD5 verified; root-owned package paths and executable launchers checked.
+Source ZIP CRC verified.
+PET SHA256: 15dfe9fb0f5d4ca18d2a56cc0b994d68de9a57490f12cea1fc98dbfc6c0af4f6
